@@ -270,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2747-count-zero-request-servers) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -618,6 +620,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2262-total-appeal-of-a-string](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2301-match-substring-after-replacement) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
