@@ -453,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/1140-stone-game-ii) |
@@ -541,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -798,6 +800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0778-swim-in-rising-water) |
@@ -990,6 +993,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/soumyaraj21/DataStructuresAndAlgorithms/tree/master/0778-swim-in-rising-water) |
